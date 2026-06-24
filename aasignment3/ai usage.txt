@@ -1,0 +1,16 @@
+#AI Usage
+GitHub copilot
+
+#Output Accepted
+I accepted help with setting up the basic Django project structure.
+I accepted suggestions for the Product and Box models.
+I accepted help creating the recommendation service and JSON endpoint.
+I accepted help writing initial test cases and documentation files.
+
+#Output I Reviewed or Changed
+I reviewed the box selection logic to keep it simple and explainable for this assignment.
+I kept the project small instead of using Django REST Framework or a more complex external package.
+I checked the README instructions and test output so I could run the project .
+
+#Mistakes or Issues Found
+the mistakes i found is that ai suggest complex algorithm for the basic logic that what i overcome with the help of ai and correct it while logic building.
